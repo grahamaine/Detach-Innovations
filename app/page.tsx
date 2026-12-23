@@ -9,7 +9,7 @@ import GallerySlideshow from '@/components/GallerySlideshow';
 import Reveal from '@/components/Reveal';
 import BlueprintGrid from '@/components/BlueprintGrid';
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export default async function Home() {
   const products = await getProducts();

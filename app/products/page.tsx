@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Studio cabins, glass-panel cabins and site offices, container conversions, modular steel furniture and shade lounges, built in Entebbe.',
 };
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export default async function ProductsPage() {
   const products = await getProducts();
