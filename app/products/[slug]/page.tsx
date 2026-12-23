@@ -8,7 +8,7 @@ import { PRODUCTS, getProduct } from '@/lib/products';
 import { getProducts } from '@/lib/data';
 import { BRAND, waLink } from '@/lib/brand';
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return PRODUCTS.map((p) => ({ slug: p.slug }));

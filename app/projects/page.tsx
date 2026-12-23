@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: 'Studio cabins, glass-panel cabins, container conversions, interiors and steel furniture built by Detach Innovations in Entebbe.',
 };
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export default async function ProjectsPage() {
   const projects = await getProjects();

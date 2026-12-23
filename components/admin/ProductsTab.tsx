@@ -27,7 +27,7 @@ export default function ProductsTab() {
   return (
     <div className="space-y-4">
       <p className="text-sm text-slate-600">
-        Add a price, change a product&apos;s short description, or hide it from the website. Changes show on the site within a minute.
+        Add a price, change a product&apos;s short description, or hide it from the website. Changes show on the site within an hour.
       </p>
       {error && <p className="text-sm text-red-700">{error}</p>}
       {PRODUCTS.map((p) => (
