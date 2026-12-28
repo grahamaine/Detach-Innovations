@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="'Arial Narrow', 'Roboto Condensed', Arial, sans-serif">
+<rect width="1600" height="900" fill="#fff"/>
+<path d="M50 0V900M100 0V900M150 0V900M200 0V900M250 0V900M300 0V900M350 0V900M400 0V900M450 0V900M500 0V900M550 0V900M600 0V900M650 0V900M700 0V900M750 0V900M800 0V900M850 0V900M900 0V900M950 0V900M1000 0V900M1050 0V900M1100 0V900M1150 0V900M1200 0V900M1250 0V900M1300 0V900M1350 0V900M1400 0V900M1450 0V900M1500 0V900M1550 0V900M0 50H1600M0 100H1600M0 150H1600M0 200H1600M0 250H1600M0 300H1600M0 350H1600M0 400H1600M0 450H1600M0 500H1600M0 550H1600M0 600H1600M0 650H1600M0 700H1600M0 750H1600M0 800H1600M0 850H1600" stroke="#334155" stroke-opacity=".08" fill="none"/>
+<text x="70" y="92" font-size="42" font-weight="700" fill="#1e293b">Section through the canopy</text>
+<text x="70" y="132" font-size="26" fill="#64748b">Structural concept, not to scale</text>
+<polygon points="1055,750 1105,750 1105,156 1055,156" fill="#e2e8f0" fill-opacity="1" stroke="#94a3b8" stroke-width="2"/>
+<line x1="1055" y1="741" x2="1105" y2="692" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="705" x2="1105" y2="655" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="669" x2="1105" y2="619" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="632" x2="1105" y2="583" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="596" x2="1105" y2="547" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="560" x2="1105" y2="510" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="523" x2="1105" y2="474" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="487" x2="1105" y2="438" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="451" x2="1105" y2="401" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="415" x2="1105" y2="365" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="378" x2="1105" y2="329" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="342" x2="1105" y2="292" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="306" x2="1105" y2="256" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="269" x2="1105" y2="220" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="1055" y1="233" x2="1105" y2="184" stroke="#94a3b8" stroke-width="1.5"/>
+<polygon points="511,700 1055,700 1055,750 511,750" fill="#cbd5e1" fill-opacity="1" stroke="#94a3b8" stroke-width="2"/>
+<line x1="560" y1="700" x2="560" y2="296" stroke="#2a3237" stroke-width="14"/>
+<line x1="532" y1="695" x2="588" y2="695" stroke="#2a3237" stroke-width="10"/>
+<line x1="478" y1="312" x2="1055" y2="197" stroke="#2a3237" stroke-width="12"/>
+<polygon points="477,285 495,285 495,304 477,304" fill="#fff" fill-opacity="1" stroke="#2a3237" stroke-width="2"/>
+<polygon points="617,257 635,257 635,276 617,276" fill="#fff" fill-opacity="1" stroke="#2a3237" stroke-width="2"/>
+<polygon points="757,228 775,228 775,247 757,247" fill="#fff" fill-opacity="1" stroke="#2a3237" stroke-width="2"/>
+<polygon points="898,200 916,200 916,219 898,219" fill="#fff" fill-opacity="1" stroke="#2a3237" stroke-width="2"/>
+<polygon points="1030,174 1048,174 1048,193 1030,193" fill="#fff" fill-opacity="1" stroke="#2a3237" stroke-width="2"/>
+<line x1="461" y1="284" x2="1055" y2="165" stroke="#2f9c82" stroke-width="7"/>
+<line x1="560" y1="527" x2="580" y2="527" stroke="#2a3237" stroke-width="12"/>
+<line x1="568" y1="684" x2="580" y2="684" stroke="#2a3237" stroke-width="9"/>
+<line x1="568" y1="657" x2="580" y2="657" stroke="#2a3237" stroke-width="9"/>
+<line x1="568" y1="631" x2="580" y2="631" stroke="#2a3237" stroke-width="9"/>
+<line x1="568" y1="605" x2="580" y2="605" stroke="#2a3237" stroke-width="9"/>
+<line x1="568" y1="579" x2="580" y2="579" stroke="#2a3237" stroke-width="9"/>
+<line x1="568" y1="553" x2="580" y2="553" stroke="#2a3237" stroke-width="9"/>
+<line x1="700" y1="177" x2="700" y2="236" stroke="#64748b" stroke-width="2"/>
+<circle cx="700" cy="236" r="6" fill="#64748b"/>
+<text x="700" y="165" font-size="30" text-anchor="middle" fill="#1e293b" font-weight="500">Roofing sheet</text>
+<line x1="412" y1="335" x2="477" y2="295" stroke="#64748b" stroke-width="2"/>
+<circle cx="477" cy="295" r="6" fill="#64748b"/>
+<text x="400" y="345" font-size="30" text-anchor="end" fill="#1e293b" font-weight="500">Purlins</text>
+<line x1="412" y1="425" x2="560" y2="436" stroke="#64748b" stroke-width="2"/>
+<circle cx="560" cy="436" r="6" fill="#64748b"/>
+<text x="400" y="435" font-size="30" text-anchor="end" fill="#1e293b" font-weight="500">Steel post</text>
+<line x1="412" y1="525" x2="568" y2="527" stroke="#64748b" stroke-width="2"/>
+<circle cx="568" cy="527" r="6" fill="#64748b"/>
+<text x="400" y="535" font-size="30" text-anchor="end" fill="#1e293b" font-weight="500">Railing</text>
+<line x1="412" y1="680" x2="535" y2="695" stroke="#64748b" stroke-width="2"/>
+<circle cx="535" cy="695" r="6" fill="#64748b"/>
+<text x="400" y="690" font-size="30" text-anchor="end" fill="#1e293b" font-weight="500">Base plate</text>
+<line x1="778" y1="410" x2="775" y2="253" stroke="#64748b" stroke-width="2"/>
+<circle cx="775" cy="253" r="6" fill="#64748b"/>
+<text x="790" y="420" font-size="30" text-anchor="start" fill="#1e293b" font-weight="500">Rafter</text>
+<line x1="1168" y1="320" x2="1055" y2="197" stroke="#64748b" stroke-width="2"/>
+<circle cx="1055" cy="197" r="6" fill="#64748b"/>
+<text x="1180" y="330" font-size="30" text-anchor="start" fill="#1e293b" font-weight="500">Fixed to the wall</text>
+<line x1="1168" y1="630" x2="1088" y2="585" stroke="#64748b" stroke-width="2"/>
+<circle cx="1088" cy="585" r="6" fill="#64748b"/>
+<text x="1180" y="640" font-size="30" text-anchor="start" fill="#1e293b" font-weight="500">Existing wall</text>
+<text x="808" y="618" font-size="30" text-anchor="middle" fill="#64748b" font-weight="500">Covered balcony</text>
+</svg>

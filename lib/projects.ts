@@ -1,6 +1,6 @@
 // Completed and in-progress work shown on /projects.
 // Photos added in the admin portal are listed after these.
-export type ProjectCategory = 'Cabins' | 'Containers' | 'Interiors' | 'Furniture' | 'Outdoor' | 'In the yard';
+export type ProjectCategory = 'Cabins' | 'Containers' | 'Interiors' | 'Furniture' | 'Outdoor' | 'Structural concepts' | 'In the yard';
 
 export type Project = {
   id: string;
@@ -11,7 +11,7 @@ export type Project = {
   trace?: { w: number; h: number; lines: number[][] } | null;
 };
 
-export const PROJECT_CATEGORIES: ProjectCategory[] = ['Cabins', 'Containers', 'Interiors', 'Furniture', 'Outdoor', 'In the yard'];
+export const PROJECT_CATEGORIES: ProjectCategory[] = ['Cabins', 'Containers', 'Interiors', 'Furniture', 'Outdoor', 'Structural concepts', 'In the yard'];
 
 export const PROJECTS: Project[] = [
   { id: 's-red-corner', src: '/images/studio-red-corner.webp', title: 'Studio cabin with covered deck', category: 'Cabins' },
@@ -44,4 +44,9 @@ export const PROJECTS: Project[] = [
   { id: 's-ladder', src: '/images/steel-step-ladder.webp', title: 'Steel step ladder', category: 'Furniture' },
   { id: 's-courtyard', src: '/images/courtyard-seating.webp', title: 'Courtyard lounge', category: 'Outdoor' },
   { id: 's-base-frame', src: '/images/zero-earth-base-frame.webp', title: 'Zero-earth base frame on blocks', category: 'In the yard' },
+  // Work on private property: concept drawings only, no site photos.
+  { id: 'c-canopy-frame', src: '/images/concepts/canopy-frame.svg', title: 'Balcony canopy and railing', category: 'Structural concepts' },
+  { id: 'c-canopy-elevation', src: '/images/concepts/canopy-elevation.svg', title: 'Canopy, front elevation', category: 'Structural concepts' },
+  { id: 'c-canopy-section', src: '/images/concepts/canopy-section.svg', title: 'Canopy, section', category: 'Structural concepts' },
+  { id: 'c-railing-panel', src: '/images/concepts/railing-panel.svg', title: 'Railing panel', category: 'Structural concepts' },
 ];
