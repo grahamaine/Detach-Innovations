@@ -4,6 +4,7 @@ import { CircleCheck } from 'lucide-react';
 import BuildImg from '@/components/BuildImg';
 import { BRAND, waLink } from '@/lib/brand';
 import { STEPS } from '@/lib/products';
+import { isDrawing } from '@/lib/concept-traces';
 import { getProducts } from '@/lib/data';
 import GallerySlideshow from '@/components/GallerySlideshow';
 import Reveal from '@/components/Reveal';
@@ -72,7 +73,7 @@ export default async function Home() {
               <div className="group relative flex flex-col h-full overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm hover:border-brand hover:shadow-xl hover:-translate-y-1 transition">
                 <Link href={`/products/${p.slug}`} className="absolute inset-0 z-0 rounded-2xl" aria-label={`${p.title} details`} />
                 <div className="relative aspect-[4/3] overflow-hidden bg-slate-900">
-                                    <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                                    <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className={`h-full w-full transition duration-500 group-hover:scale-105 ${isDrawing(p.photos[0].src) ? 'bg-white object-contain' : 'object-cover'}`} />
                   <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-brand px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow"><ProductIcon slug={p.slug} size={12} />
                     {p.category}
                   </span>

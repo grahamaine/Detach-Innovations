@@ -146,6 +146,32 @@ export const PRODUCTS: Product[] = [
     ],
   },
   {
+    slug: 'balcony-canopies',
+    title: 'Balcony Canopies & Railings',
+    category: 'Canopies',
+    icon: '⛱️',
+    summary:
+      'Steel canopy frames with translucent roofing and matching railings, fabricated to fit your balcony or terrace and welded in place.',
+    body: [
+      'We cover balconies and terraces with a steel frame: posts on base plates, rafters fixed back to the wall, and purlins carrying translucent sheets that keep the rain off and let daylight through.',
+      'The railing is made to match, with horizontal bars welded between the posts and ground smooth.',
+      'This work is on private property, so we show it as structural concept drawings instead of site photos.',
+    ],
+    features: [
+      'Steel posts, rafters and purlins',
+      'Translucent roofing sheets',
+      'Matching welded steel railings',
+      'Welded and fitted on site',
+    ],
+    uses: ['Balconies', 'Terraces', 'Verandas', 'Rental apartments'],
+    photos: [
+      { src: '/images/concepts/canopy-frame.svg', alt: 'Structural concept: balcony canopy and railing frame' },
+      { src: '/images/concepts/canopy-elevation.svg', alt: 'Structural concept: canopy front elevation' },
+      { src: '/images/concepts/canopy-section.svg', alt: 'Structural concept: section from post to wall' },
+      { src: '/images/concepts/railing-panel.svg', alt: 'Structural concept: welded railing panel' },
+    ],
+  },
+  {
     slug: 'custom-steel-work',
     title: 'Custom Steel Work',
     category: 'Steel work',

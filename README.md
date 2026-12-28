@@ -38,6 +38,7 @@ Founded by **Buqirwa Jimie**, steeler and inventor, who also designed our modula
 | [Container conversions](https://detachinnovations.vercel.app/products/container-conversions) | Shipping containers cut, framed and fitted out as shops, kiosks, offices and rooms |
 | [Modular steel furniture](https://detachinnovations.vercel.app/products/modular-steel-furniture) | Welded frames that rearrange into bed, sofa, bench, shelving and storage |
 | [Shade lounges](https://detachinnovations.vercel.app/products/shade-lounges) | Steel roof, shade-net walls and raised decks for cafés, waiting areas and gardens |
+| [Balcony canopies & railings](https://detachinnovations.vercel.app/products/balcony-canopies) | Steel canopy frames with translucent roofing and matching welded railings |
 
 ### How we build
 

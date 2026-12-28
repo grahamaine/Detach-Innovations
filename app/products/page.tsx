@@ -2,12 +2,13 @@ import Link from 'next/link';
 import ProductIcon from '@/components/ProductIcon';
 import BuildImg from '@/components/BuildImg';
 import type { Metadata } from 'next';
+import { isDrawing } from '@/lib/concept-traces';
 import { getProducts } from '@/lib/data';
 import Reveal from '@/components/Reveal';
 
 export const metadata: Metadata = {
   title: 'Products',
-  description: 'Studio cabins, glass-panel cabins and site offices, container conversions, modular steel furniture and shade lounges, built in Entebbe.',
+  description: 'Studio cabins, glass-panel cabins and site offices, container conversions, modular steel furniture, shade lounges and balcony canopies, built in Entebbe.',
 };
 
 export const revalidate = 3600;
@@ -30,7 +31,7 @@ export default async function ProductsPage() {
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-brand hover:shadow-xl"
             >
               <div className="relative aspect-[4/3] overflow-hidden bg-slate-900">
-                                <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                                <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className={`h-full w-full transition duration-500 group-hover:scale-105 ${isDrawing(p.photos[0].src) ? 'bg-white object-contain' : 'object-cover'}`} />
                 <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-brand px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow"><ProductIcon slug={p.slug} size={12} />{p.category}</span>
               </div>
               <div className="flex flex-1 flex-col p-6">
