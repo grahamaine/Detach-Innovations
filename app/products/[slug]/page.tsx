@@ -5,6 +5,7 @@ import BuildImg from '@/components/BuildImg';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { PRODUCTS, getProduct } from '@/lib/products';
+import { isDrawing } from '@/lib/concept-traces';
 import { getProducts } from '@/lib/data';
 import { BRAND, waLink } from '@/lib/brand';
 
@@ -42,7 +43,7 @@ export default async function ProductDetail({ params }: { params: Promise<{ slug
             <div className="mt-3 grid grid-cols-3 gap-3">
               {rest.map((ph) => (
                 <figure key={ph.src}>
-                  <BuildImg src={ph.src} alt={ph.alt} loading="lazy" frameClass="rounded-xl ring-1 ring-slate-200" className="aspect-square w-full object-cover" />
+                  <BuildImg src={ph.src} alt={ph.alt} loading="lazy" frameClass="rounded-xl ring-1 ring-slate-200" className={`aspect-square w-full ${isDrawing(ph.src) ? 'bg-white object-contain' : 'object-cover'}`} />
                   <figcaption className="mt-1 text-xs leading-snug text-slate-600">{ph.alt}</figcaption>
                 </figure>
               ))}

@@ -151,16 +151,18 @@ export const PRODUCTS: Product[] = [
     category: 'Steel work',
     icon: '🔧',
     summary:
-      'Made-to-order steel pieces — step ladders, table and bench frames, railings and grilles — cut, welded and painted in our yard.',
+      'Made-to-order steel pieces — step ladders, table and bench frames, railings, grilles and balcony canopies — cut, welded and painted in our yard.',
     body: [
       'Beyond full units, we make single steel pieces to your measurements: step ladders, table and bench frames, balcony railings, grilles and brackets.',
       'Everything is cut and welded in our Entebbe workshop from the same steel stock we sell, then painted in the colour you choose.',
+      'For balconies and terraces we fabricate steel canopy frames with translucent roofing sheets, and matching railings welded in place on site. Work on private homes is shown here as structural concept drawings, not photos.',
     ],
     features: [
       'Box tube, angle and flat bar construction',
       'Welded and painted to your colour',
       'Built to your measurements',
       'Glass, timber or steel tops for tables',
+      'Balcony canopies with translucent roofing',
     ],
     uses: ['Homes and gardens', 'Hotels, cafés and bars', 'Shops and stores', 'Construction sites'],
     photos: [
@@ -168,6 +170,10 @@ export const PRODUCTS: Product[] = [
       { src: '/images/steel-glass-table.webp', alt: 'Steel table frame with a black glass top' },
       { src: '/images/pergola-benches.webp', alt: 'Steel-framed benches and tables under a timber pergola' },
       { src: '/images/studio-railings.webp', alt: 'Steel balcony railings on a studio cabin' },
+      { src: '/images/concepts/canopy-frame.svg', alt: 'Structural concept: balcony canopy and railing frame' },
+      { src: '/images/concepts/canopy-elevation.svg', alt: 'Structural concept: canopy front elevation' },
+      { src: '/images/concepts/canopy-section.svg', alt: 'Structural concept: section from post to wall' },
+      { src: '/images/concepts/railing-panel.svg', alt: 'Structural concept: welded railing panel' },
     ],
   },
 ];
