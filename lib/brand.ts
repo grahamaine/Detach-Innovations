@@ -6,7 +6,7 @@ export const BRAND = {
   owner: 'Buqirwa Jimie',
   ownerTitle: 'Steeler / Inventor',
   description:
-    'Detach Innovations — Earth Moving Housing. Entebbe fabrication workshop building mobile temporary units: studio cabins, glass-panel cabins and site offices, container conversions, shade lounges and modular steel furniture, plus bulk steel materials for sale. Delivered and set up across Uganda.',
+    'Detach Innovations — Earth Moving Housing. Entebbe construction and fabrication workshop building mobile temporary units: studio cabins, glass-panel cabins and site offices, container conversions, shade lounges and modular steel furniture. Delivered and set up across Uganda.',
   address: 'Berkely Rd, Entebbe, Uganda',
   street: 'Berkely Rd',
   locality: 'Entebbe',

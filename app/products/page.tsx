@@ -1,14 +1,14 @@
 import Link from 'next/link';
 import ProductIcon from '@/components/ProductIcon';
-import { Wrench } from 'lucide-react';
 import BuildImg from '@/components/BuildImg';
 import type { Metadata } from 'next';
+import { isDrawing } from '@/lib/concept-traces';
 import { getProducts } from '@/lib/data';
 import Reveal from '@/components/Reveal';
 
 export const metadata: Metadata = {
   title: 'Products',
-  description: 'Studio cabins, glass-panel cabins and site offices, container conversions, modular steel furniture and shade lounges, built in Entebbe.',
+  description: 'Studio cabins, glass-panel cabins and site offices, container conversions, modular steel furniture, shade lounges and balcony canopies, built in Entebbe.',
 };
 
 export const revalidate = 3600;
@@ -31,7 +31,7 @@ export default async function ProductsPage() {
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:border-brand hover:shadow-xl"
             >
               <div className="relative aspect-[4/3] overflow-hidden bg-slate-900">
-                                <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                                <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className={`h-full w-full transition duration-500 group-hover:scale-105 ${isDrawing(p.photos[0].src) ? 'bg-white object-contain' : 'object-cover'}`} />
                 <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-brand px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow"><ProductIcon slug={p.slug} size={12} />{p.category}</span>
               </div>
               <div className="flex flex-1 flex-col p-6">
@@ -46,16 +46,6 @@ export default async function ProductsPage() {
           </Reveal>
         ))}
       </div>
-      <Reveal className="mt-12 rounded-2xl border border-slate-200 bg-slate-50 p-8 md:p-10 flex flex-col md:flex-row items-center gap-6">
-        <div className="grid h-20 w-20 shrink-0 place-items-center rounded-2xl bg-steel text-white animate-float"><Wrench size={40} aria-hidden="true" /></div>
-        <div className="flex-1 text-center md:text-left">
-          <h2 className="text-2xl md:text-3xl font-bold text-slate-900 uppercase">Need steel materials?</h2>
-          <p className="mt-2 text-slate-600">We sell tube, angle, flat bar, pipe and sheets from our bulk stock.</p>
-        </div>
-        <Link href="/steel" className="btn-shine shrink-0 bg-steel hover:bg-steel-dark text-white font-bold px-8 py-3 rounded-xl shadow-lg transition hover:-translate-y-0.5 uppercase tracking-wide">
-          Steel Supply →
-        </Link>
-      </Reveal>
     </div>
   );
 }

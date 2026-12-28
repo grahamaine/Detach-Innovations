@@ -3,7 +3,8 @@ import ProductIcon from '@/components/ProductIcon';
 import { CircleCheck } from 'lucide-react';
 import BuildImg from '@/components/BuildImg';
 import { BRAND, waLink } from '@/lib/brand';
-import { STEEL_ITEMS, STEPS } from '@/lib/products';
+import { STEPS } from '@/lib/products';
+import { isDrawing } from '@/lib/concept-traces';
 import { getProducts } from '@/lib/data';
 import GallerySlideshow from '@/components/GallerySlideshow';
 import Reveal from '@/components/Reveal';
@@ -31,7 +32,7 @@ export default async function Home() {
           </p>
           <p className="mt-6 text-lg md:text-xl text-slate-700 max-w-2xl leading-relaxed">
             Studio cabins, site offices, container conversions and steel furniture — fabricated in
-            Entebbe, delivered and fitted anywhere in Uganda. Plus steel materials sold in bulk.
+            Entebbe, delivered and fitted anywhere in Uganda.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4">
             <Link
@@ -72,7 +73,7 @@ export default async function Home() {
               <div className="group relative flex flex-col h-full overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm hover:border-brand hover:shadow-xl hover:-translate-y-1 transition">
                 <Link href={`/products/${p.slug}`} className="absolute inset-0 z-0 rounded-2xl" aria-label={`${p.title} details`} />
                 <div className="relative aspect-[4/3] overflow-hidden bg-slate-900">
-                                    <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+                                    <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className={`h-full w-full transition duration-500 group-hover:scale-105 ${isDrawing(p.photos[0].src) ? 'bg-white object-contain' : 'object-cover'}`} />
                   <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-brand px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow"><ProductIcon slug={p.slug} size={12} />
                     {p.category}
                   </span>
@@ -91,31 +92,6 @@ export default async function Home() {
               </div>
             </Reveal>
           ))}
-
-          {/* Steel supply card */}
-          <Reveal delay={200}>
-            <div className="group relative flex flex-col h-full overflow-hidden rounded-2xl border border-steel bg-steel text-white shadow-sm hover:shadow-xl hover:-translate-y-1 transition">
-              <Link href="/steel" className="absolute inset-0 z-0 rounded-2xl" aria-label="Steel supply details" />
-              <div className="relative aspect-[4/3] overflow-hidden">
-                                <BuildImg src="/images/workshop-grinding.webp" alt="Fabricator cutting steel with an angle grinder" loading="lazy" className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105" />
-                <span className="absolute left-3 top-3 rounded-full bg-spark px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-steel shadow">
-                  Steel supply
-                </span>
-              </div>
-              <div className="flex flex-1 flex-col p-6">
-                <h3 className="text-xl font-bold uppercase">Steel Materials</h3>
-                <p className="mt-3 text-sm text-slate-300 leading-relaxed flex-1">
-                  We buy steel in bulk for our own work and sell from the same stock — tube, angle, flat bar, pipe and sheets.
-                </p>
-                <Link
-                  href="/steel"
-                  className="btn-shine relative z-10 mt-5 text-center bg-spark hover:bg-amber-400 text-steel font-bold px-4 py-2.5 rounded-lg transition hover:-translate-y-0.5 uppercase tracking-wide"
-                >
-                  See Steel Stock
-                </Link>
-              </div>
-            </div>
-          </Reveal>
         </div>
       </section>
 
@@ -126,7 +102,7 @@ export default async function Home() {
             ['Entebbe', 'Workshop & yard'],
             ['Nationwide', 'Delivery & fitting'],
             ['Custom', 'Drawn to your plan'],
-            ['Bulk', 'Steel supply'],
+            ['Movable', 'Sits on blocks, no slab'],
           ].map(([big, small]) => (
             <div key={small}>
               <p className="text-3xl md:text-4xl font-black text-brand uppercase">{big}</p>
@@ -162,42 +138,6 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* STEEL SUPPLY BAND */}
-      <section className="relative overflow-hidden py-20 px-6">
-        <BlueprintGrid />
-        <div className="relative max-w-7xl mx-auto grid gap-10 md:grid-cols-2 items-center">
-          <Reveal>
-            <span className="text-xs font-semibold text-amber-700 uppercase tracking-widest">Steel Supply</span>
-            <h2 className="mt-1 text-3xl md:text-4xl font-bold text-slate-900 uppercase">Steel materials, sold from our stock</h2>
-            <p className="mt-4 text-slate-700 max-w-xl leading-relaxed">
-              We buy steel in large quantities for our own fabrication and sell from the same stock to
-              builders, welders and workshops. Tell us what you need and we&apos;ll confirm what&apos;s in the yard and the price.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/steel" className="btn-shine bg-spark hover:bg-amber-400 text-steel font-bold px-8 py-3 rounded-xl shadow-lg transition hover:-translate-y-0.5 uppercase tracking-wide">
-                View Steel Stock
-              </Link>
-              <a
-                href={waLink(`Hello ${BRAND.name}, I'd like steel prices. I need: `)}
-                target="_blank"
-                rel="noopener"
-                className="border border-slate-300 bg-white hover:border-slate-500 text-slate-800 font-medium px-8 py-3 rounded-xl transition uppercase tracking-wide"
-              >
-                Ask for Prices
-              </a>
-            </div>
-          </Reveal>
-          <Reveal className="grid grid-cols-2 gap-3">
-            {STEEL_ITEMS.map((s) => (
-              <div key={s.title} className="rounded-xl border border-slate-200 bg-white/85 backdrop-blur p-4 shadow-sm">
-                <p className="font-bold text-slate-900 uppercase">{s.title}</p>
-                <p className="mt-1 text-xs text-slate-600">{s.note}</p>
-              </div>
-            ))}
-          </Reveal>
-        </div>
-      </section>
-
       {/* GALLERY */}
       <section id="gallery" className="relative overflow-hidden py-20 px-6">
         <BlueprintGrid />
@@ -219,14 +159,13 @@ export default async function Home() {
           <div>
             <h2 className="text-3xl font-bold text-slate-900 uppercase">Why {BRAND.name}</h2>
             <p className="mt-4 text-slate-600 leading-relaxed">
-              We fabricate in our own yard with steel from our own stock, so we control the quality and
-              the timeline from the first cut to the final coat of paint.
+              We build every unit in our own yard, so we control the quality and the timeline from the first cut to the final coat of paint.
             </p>
           </div>
           <ul className="space-y-4">
             {[
               'Drawn to scale and approved before we cut',
-              'Steel from our own bulk stock',
+              'Cut, welded and finished in our Entebbe yard',
               'No slab needed — units sit on blocks and can move',
               'Delivered and fitted anywhere in Uganda',
             ].map((item) => (

@@ -8,7 +8,7 @@ import BlueprintGrid from '@/components/BlueprintGrid';
 
 export const metadata: Metadata = {
   title: 'About',
-  description: `About ${BRAND.fullName}: an Entebbe fabrication workshop building mobile temporary units and supplying steel.`,
+  description: `About ${BRAND.fullName}: an Entebbe fabrication workshop building and fitting mobile temporary units.`,
 };
 
 export default function AboutPage() {
@@ -31,8 +31,8 @@ export default function AboutPage() {
             cabins, site offices, container conversions, shade lounges and modular steel furniture.
           </p>
           <p className="mt-4 text-slate-600 leading-relaxed">
-            We buy steel in bulk for our own work and sell from that stock too, so builders and
-            workshops can source materials and fabrication from one yard.
+            We handle both the construction and the fabrication: each unit is drawn to scale, cut, welded
+            and finished in our yard, then delivered and fitted on your site.
           </p>
           <div className="mt-6 rounded-2xl border border-slate-200 bg-brand-light p-5">
             <p className="text-xs font-semibold text-brand uppercase tracking-wider">Founder</p>

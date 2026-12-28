@@ -146,23 +146,47 @@ export const PRODUCTS: Product[] = [
     ],
   },
   {
+    slug: 'balcony-canopies',
+    title: 'Balcony Canopies & Railings',
+    category: 'Canopies',
+    icon: '⛱️',
+    summary:
+      'Steel canopy frames with translucent roofing and matching railings, fabricated to fit your balcony or terrace and welded in place.',
+    body: [
+      'We cover balconies and terraces with a steel frame: posts on base plates, rafters fixed back to the wall, and purlins carrying translucent sheets that keep the rain off and let daylight through.',
+      'The railing is made to match, with horizontal bars welded between the posts and ground smooth.',
+      'This work is on private property, so we show it as structural concept drawings instead of site photos.',
+    ],
+    features: [
+      'Steel posts, rafters and purlins',
+      'Translucent roofing sheets',
+      'Matching welded steel railings',
+      'Welded and fitted on site',
+    ],
+    uses: ['Balconies', 'Terraces', 'Verandas', 'Rental apartments'],
+    photos: [
+      { src: '/images/concepts/canopy-frame.svg', alt: 'Structural concept: balcony canopy and railing frame' },
+      { src: '/images/concepts/canopy-elevation.svg', alt: 'Structural concept: canopy front elevation' },
+      { src: '/images/concepts/canopy-section.svg', alt: 'Structural concept: section from post to wall' },
+      { src: '/images/concepts/railing-panel.svg', alt: 'Structural concept: welded railing panel' },
+    ],
+  },
+  {
     slug: 'custom-steel-work',
     title: 'Custom Steel Work',
     category: 'Steel work',
     icon: '🔧',
     summary:
-      'Made-to-order steel pieces — step ladders, table and bench frames, railings, grilles and balcony canopies — cut, welded and painted in our yard.',
+      'Made-to-order steel pieces — step ladders, table and bench frames, railings and grilles — cut, welded and painted in our yard.',
     body: [
       'Beyond full units, we make single steel pieces to your measurements: step ladders, table and bench frames, balcony railings, grilles and brackets.',
-      'Everything is cut and welded in our Entebbe workshop from the same steel stock we sell, then painted in the colour you choose.',
-      'For balconies and terraces we fabricate steel canopy frames with translucent roofing sheets, and matching railings welded in place on site. Work on private homes is shown here as structural concept drawings, not photos.',
+      'Everything is cut and welded in our Entebbe workshop, then painted in the colour you choose.',
     ],
     features: [
       'Box tube, angle and flat bar construction',
       'Welded and painted to your colour',
       'Built to your measurements',
       'Glass, timber or steel tops for tables',
-      'Balcony canopies with translucent roofing',
     ],
     uses: ['Homes and gardens', 'Hotels, cafés and bars', 'Shops and stores', 'Construction sites'],
     photos: [
@@ -170,21 +194,8 @@ export const PRODUCTS: Product[] = [
       { src: '/images/steel-glass-table.webp', alt: 'Steel table frame with a black glass top' },
       { src: '/images/pergola-benches.webp', alt: 'Steel-framed benches and tables under a timber pergola' },
       { src: '/images/studio-railings.webp', alt: 'Steel balcony railings on a studio cabin' },
-      { src: '/images/concepts/canopy-frame.svg', alt: 'Structural concept: balcony canopy and railing frame' },
-      { src: '/images/concepts/canopy-elevation.svg', alt: 'Structural concept: canopy front elevation' },
-      { src: '/images/concepts/canopy-section.svg', alt: 'Structural concept: section from post to wall' },
-      { src: '/images/concepts/railing-panel.svg', alt: 'Structural concept: welded railing panel' },
     ],
   },
-];
-
-export const STEEL_ITEMS = [
-  { title: 'Box & square tube', note: 'For frames, gates and furniture' },
-  { title: 'Angle line', note: 'For frames, brackets and supports' },
-  { title: 'Flat bar', note: 'For bracing, grilles and trims' },
-  { title: 'Round pipe', note: 'For railings, posts and structures' },
-  { title: 'Sheets & roofing', note: 'For cladding, roofs and panels' },
-  { title: 'Cut to length', note: 'Ask and we cut it in the yard' },
 ];
 
 export const STEPS = [
