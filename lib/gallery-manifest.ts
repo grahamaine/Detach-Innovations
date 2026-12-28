@@ -22,6 +22,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   { src: '/images/cabin-side.webp', caption: 'Glass-panel cabin, side view' },
   { src: '/images/pergola-benches.webp', caption: 'Steel-framed tables and benches under a pergola' },
   { src: '/images/studio-deck-garden.webp', caption: 'Deck seating overlooking the garden' },
+  { src: '/images/balcony-canopy-fitting.webp', caption: 'Fitting the railing under a translucent balcony canopy' },
   { src: '/images/concepts/canopy-frame.svg', caption: 'Structural concept: balcony canopy and steel railing' },
   { src: '/images/steel-frame-pair.webp', caption: 'Modular steel seating frames' },
   { src: '/images/steel-step-ladder.webp', caption: 'Made-to-order steel step ladder' },
