@@ -1,4 +1,4 @@
-import { CONCEPT_TRACES } from '@/lib/concept-traces';
+import { DRAWING_TRACES } from '@/lib/drawings';
 import { PHOTO_TRACES, type PhotoTrace } from '@/lib/photo-traces';
 
 /** Pick the overlay fit that matches how the photo's <img> is cropped. */
@@ -9,7 +9,7 @@ export function fitFor(className = '') {
 }
 
 export function traceFor(src: string, trace?: PhotoTrace | null) {
-  return trace ?? PHOTO_TRACES[src] ?? CONCEPT_TRACES[src] ?? null;
+  return trace ?? PHOTO_TRACES[src] ?? DRAWING_TRACES[src] ?? null;
 }
 
 // The photo's structural lines as a blueprint overlay, drawn ground-up.

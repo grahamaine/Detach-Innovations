@@ -1,5 +1,5 @@
 import { supabase } from '@/lib/supabase';
-import { PROJECTS, type Project } from '@/lib/projects';
+import { PROJECTS, PROJECT_CATEGORIES, type Project } from '@/lib/projects';
 import { PRODUCTS, type Product } from '@/lib/products';
 
 /** Projects for the public site: uploaded photos first (newest first), then the built-in set. */
@@ -13,7 +13,8 @@ export async function getProjects(): Promise<Project[]> {
     .order('sort', { ascending: true })
     .order('created_at', { ascending: false });
   if (error || !data) return PROJECTS;
-  const uploaded: Project[] = data.map((r) => ({ id: r.id, src: r.image_url, title: r.title, category: r.category, trace: r.trace }));
+  // Projects shows finished work only, so anything filed under an old category stays off the page.
+  const uploaded: Project[] = data.filter((r) => PROJECT_CATEGORIES.includes(r.category)).map((r) => ({ id: r.id, src: r.image_url, title: r.title, category: r.category, trace: r.trace }));
   return [...uploaded, ...PROJECTS];
 }
 

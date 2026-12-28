@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="'Arial Narrow','Roboto Condensed',Arial,sans-serif">
+<rect width="1600" height="1000" fill="#fff"/><path d="M50 0V1000M100 0V1000M150 0V1000M200 0V1000M250 0V1000M300 0V1000M350 0V1000M400 0V1000M450 0V1000M500 0V1000M550 0V1000M600 0V1000M650 0V1000M700 0V1000M750 0V1000M800 0V1000M850 0V1000M900 0V1000M950 0V1000M1000 0V1000M1050 0V1000M1100 0V1000M1150 0V1000M1200 0V1000M1250 0V1000M1300 0V1000M1350 0V1000M1400 0V1000M1450 0V1000M1500 0V1000M1550 0V1000M0 50H1600M0 100H1600M0 150H1600M0 200H1600M0 250H1600M0 300H1600M0 350H1600M0 400H1600M0 450H1600M0 500H1600M0 550H1600M0 600H1600M0 650H1600M0 700H1600M0 750H1600M0 800H1600M0 850H1600M0 900H1600M0 950H1600" stroke="#334155" stroke-opacity=".07" fill="none"/>
+<text x="70" y="82" font-size="44" font-weight="700" fill="#1e293b">Front view, one frame</text><text x="70" y="124" font-size="28" fill="#64748b">All dimensions in millimetres</text>
+<line x1="190" y1="569.5" x2="1510" y2="569.5" stroke="#c2570c" stroke-width="5"/>
+<line x1="1510" y1="569.5" x2="190" y2="569.5" stroke="#c2570c" stroke-width="5"/>
+<line x1="190" y1="754.3" x2="1510" y2="754.3" stroke="#c2570c" stroke-width="5"/>
+<line x1="1510" y1="754.3" x2="190" y2="754.3" stroke="#c2570c" stroke-width="5"/>
+<line x1="190" y1="833.5" x2="190" y2="437.5" stroke="#c2570c" stroke-width="5"/>
+<line x1="190" y1="833.5" x2="190" y2="272.5" stroke="#c2570c" stroke-width="5"/>
+<line x1="1510" y1="833.5" x2="1510" y2="437.5" stroke="#c2570c" stroke-width="5"/>
+<line x1="1510" y1="833.5" x2="1510" y2="272.5" stroke="#c2570c" stroke-width="5"/>
+<line x1="190" y1="272.5" x2="1510" y2="272.5" stroke="#c2570c" stroke-width="5"/>
+<line x1="355" y1="569.5" x2="355" y2="272.5" stroke="#2563eb" stroke-width="3"/>
+<line x1="520" y1="569.5" x2="520" y2="272.5" stroke="#2563eb" stroke-width="3"/>
+<line x1="685" y1="569.5" x2="685" y2="272.5" stroke="#2563eb" stroke-width="3"/>
+<line x1="850" y1="569.5" x2="850" y2="272.5" stroke="#2563eb" stroke-width="3"/>
+<line x1="1015" y1="569.5" x2="1015" y2="272.5" stroke="#2563eb" stroke-width="3"/>
+<line x1="1180" y1="569.5" x2="1180" y2="272.5" stroke="#2563eb" stroke-width="3"/>
+<line x1="1345" y1="569.5" x2="1345" y2="272.5" stroke="#2563eb" stroke-width="3"/>
+<line x1="190" y1="879.5" x2="1510" y2="879.5" stroke="#64748b" stroke-width="2"/>
+<line x1="190" y1="841.5" x2="190" y2="887.5" stroke="#64748b" stroke-width="1.5"/>
+<line x1="183" y1="886.5" x2="197" y2="872.5" stroke="#64748b" stroke-width="3"/>
+<line x1="1510" y1="841.5" x2="1510" y2="887.5" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1503" y1="886.5" x2="1517" y2="872.5" stroke="#64748b" stroke-width="3"/>
+<text x="850" y="913.5" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">2,000</text>
+<line x1="144" y1="833.5" x2="144" y2="272.5" stroke="#64748b" stroke-width="2"/>
+<line x1="182" y1="833.5" x2="136" y2="833.5" stroke="#64748b" stroke-width="1.5"/>
+<line x1="137" y1="840.5" x2="151" y2="826.5" stroke="#64748b" stroke-width="3"/>
+<line x1="182" y1="272.5" x2="136" y2="272.5" stroke="#64748b" stroke-width="1.5"/>
+<line x1="137" y1="279.5" x2="151" y2="265.5" stroke="#64748b" stroke-width="3"/>
+<text x="132" y="553" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 132 553)">850</text>
+<line x1="1556" y1="833.5" x2="1556" y2="569.5" stroke="#64748b" stroke-width="2"/>
+<line x1="1518" y1="833.5" x2="1564" y2="833.5" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1549" y1="840.5" x2="1563" y2="826.5" stroke="#64748b" stroke-width="3"/>
+<line x1="1518" y1="569.5" x2="1564" y2="569.5" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1549" y1="576.5" x2="1563" y2="562.5" stroke="#64748b" stroke-width="3"/>
+<text x="1588" y="701.5" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 1588 701.5)">400</text>
+</svg>

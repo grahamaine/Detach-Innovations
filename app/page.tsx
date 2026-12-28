@@ -4,7 +4,7 @@ import { CircleCheck } from 'lucide-react';
 import BuildImg from '@/components/BuildImg';
 import { BRAND, waLink } from '@/lib/brand';
 import { STEPS } from '@/lib/products';
-import { isDrawing } from '@/lib/concept-traces';
+import { costOf, ugx } from '@/lib/builds';
 import { getProducts } from '@/lib/data';
 import GallerySlideshow from '@/components/GallerySlideshow';
 import Reveal from '@/components/Reveal';
@@ -73,7 +73,7 @@ export default async function Home() {
               <div className="group relative flex flex-col h-full overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm hover:border-brand hover:shadow-xl hover:-translate-y-1 transition">
                 <Link href={`/products/${p.slug}`} className="absolute inset-0 z-0 rounded-2xl" aria-label={`${p.title} details`} />
                 <div className="relative aspect-[4/3] overflow-hidden bg-slate-900">
-                                    <BuildImg src={p.photos[0].src} alt={p.photos[0].alt} loading="lazy" className={`h-full w-full transition duration-500 group-hover:scale-105 ${isDrawing(p.photos[0].src) ? 'bg-white object-contain' : 'object-cover'}`} />
+                                    <BuildImg src={p.photo.src} alt={p.photo.alt} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
                   <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-brand px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-white shadow"><ProductIcon slug={p.slug} size={12} />
                     {p.category}
                   </span>
@@ -81,7 +81,7 @@ export default async function Home() {
                 <div className="flex flex-1 flex-col p-6">
                   <h3 className="text-xl font-bold text-slate-900 group-hover:text-brand transition uppercase">{p.title}</h3>
                   <p className="mt-3 text-sm text-slate-600 leading-relaxed flex-1">{p.summary}</p>
-                  {p.priceNote && <p className="mt-3 text-sm font-bold text-brand">{p.priceNote}</p>}
+                  <p className="mt-3 text-sm font-bold text-brand">{p.priceNote || `Guide cost ${ugx(costOf(p.slug).guide)}`}</p>
                   <Link
                     href={`/request?item=${encodeURIComponent(p.title)}`}
                     className="btn-shine relative z-10 mt-5 text-center bg-brand hover:bg-brand-dark text-white font-bold px-4 py-2.5 rounded-lg transition hover:-translate-y-0.5 uppercase tracking-wide"

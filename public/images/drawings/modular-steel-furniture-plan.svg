@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="'Arial Narrow','Roboto Condensed',Arial,sans-serif">
+<rect width="1600" height="1000" fill="#fff"/><path d="M50 0V1000M100 0V1000M150 0V1000M200 0V1000M250 0V1000M300 0V1000M350 0V1000M400 0V1000M450 0V1000M500 0V1000M550 0V1000M600 0V1000M650 0V1000M700 0V1000M750 0V1000M800 0V1000M850 0V1000M900 0V1000M950 0V1000M1000 0V1000M1050 0V1000M1100 0V1000M1150 0V1000M1200 0V1000M1250 0V1000M1300 0V1000M1350 0V1000M1400 0V1000M1450 0V1000M1500 0V1000M1550 0V1000M0 50H1600M0 100H1600M0 150H1600M0 200H1600M0 250H1600M0 300H1600M0 350H1600M0 400H1600M0 450H1600M0 500H1600M0 550H1600M0 600H1600M0 650H1600M0 700H1600M0 750H1600M0 800H1600M0 850H1600M0 900H1600M0 950H1600" stroke="#334155" stroke-opacity=".07" fill="none"/>
+<text x="70" y="82" font-size="44" font-weight="700" fill="#1e293b">Ways to arrange the set</text><text x="70" y="124" font-size="28" fill="#64748b">All dimensions in millimetres. Seen from above</text>
+<polygon points="190,677.1 609,677.1 609,467.6 190,467.6" fill="#dcefe5" fill-opacity="1" stroke="#1e293b" stroke-width="3"/>
+<polygon points="190,693.9 609,693.9 609,677.1 190,677.1" fill="#475569" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<polygon points="190,467.6 609,467.6 609,258.1 190,258.1" fill="#dcefe5" fill-opacity="1" stroke="#1e293b" stroke-width="3"/>
+<polygon points="190,258.1 609,258.1 609,241.3 190,241.3" fill="#475569" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<text x="399.5" y="371.5" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Two frames</text>
+<text x="399.5" y="581" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">make one bed</text>
+<polygon points="734.8,467.6 1153.8,467.6 1153.8,258.1 734.8,258.1" fill="#dcefe5" fill-opacity="1" stroke="#1e293b" stroke-width="3"/>
+<polygon points="734.8,258.1 1153.8,258.1 1153.8,241.3 734.8,241.3" fill="#475569" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<polygon points="881.4,666.7 1007.1,666.7 1007.1,541 881.4,541" fill="#fbd5c5" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<text x="944.3" y="371.5" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Sofa</text>
+<text x="944.3" y="611.1" font-size="22" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Table</text>
+<polygon points="1227.1,467.6 1510,467.6 1510,258.1 1227.1,258.1" fill="#dcefe5" fill-opacity="1" stroke="#1e293b" stroke-width="3"/>
+<polygon points="1227.1,258.1 1510,258.1 1510,241.3 1227.1,241.3" fill="#475569" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<text x="1367.5" y="371.5" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Second sofa</text>
+<text x="1367.5" y="420.5" font-size="22" text-anchor="middle" fill="#64748b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">(cropped)</text>
+<line x1="190" y1="739.9" x2="609" y2="739.9" stroke="#64748b" stroke-width="2"/>
+<line x1="190" y1="701.9" x2="190" y2="747.9" stroke="#64748b" stroke-width="1.5"/>
+<line x1="183" y1="746.9" x2="197" y2="732.9" stroke="#64748b" stroke-width="3"/>
+<line x1="609" y1="701.9" x2="609" y2="747.9" stroke="#64748b" stroke-width="1.5"/>
+<line x1="602" y1="746.9" x2="616" y2="732.9" stroke="#64748b" stroke-width="3"/>
+<text x="399.5" y="773.9" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">2,000</text>
+<line x1="144" y1="677.1" x2="144" y2="258.1" stroke="#64748b" stroke-width="2"/>
+<line x1="182" y1="677.1" x2="136" y2="677.1" stroke="#64748b" stroke-width="1.5"/>
+<line x1="137" y1="684.1" x2="151" y2="670.1" stroke="#64748b" stroke-width="3"/>
+<line x1="182" y1="258.1" x2="136" y2="258.1" stroke="#64748b" stroke-width="1.5"/>
+<line x1="137" y1="265.1" x2="151" y2="251.1" stroke="#64748b" stroke-width="3"/>
+<text x="132" y="467.6" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 132 467.6)">2,000</text>
+<line x1="734.8" y1="739.9" x2="1153.8" y2="739.9" stroke="#64748b" stroke-width="2"/>
+<line x1="734.8" y1="701.9" x2="734.8" y2="747.9" stroke="#64748b" stroke-width="1.5"/>
+<line x1="727.8" y1="746.9" x2="741.8" y2="732.9" stroke="#64748b" stroke-width="3"/>
+<line x1="1153.8" y1="701.9" x2="1153.8" y2="747.9" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1146.8" y1="746.9" x2="1160.8" y2="732.9" stroke="#64748b" stroke-width="3"/>
+<text x="944.3" y="773.9" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">2,000</text>
+</svg>

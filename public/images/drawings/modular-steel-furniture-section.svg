@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="'Arial Narrow','Roboto Condensed',Arial,sans-serif">
+<rect width="1600" height="1000" fill="#fff"/><path d="M50 0V1000M100 0V1000M150 0V1000M200 0V1000M250 0V1000M300 0V1000M350 0V1000M400 0V1000M450 0V1000M500 0V1000M550 0V1000M600 0V1000M650 0V1000M700 0V1000M750 0V1000M800 0V1000M850 0V1000M900 0V1000M950 0V1000M1000 0V1000M1050 0V1000M1100 0V1000M1150 0V1000M1200 0V1000M1250 0V1000M1300 0V1000M1350 0V1000M1400 0V1000M1450 0V1000M1500 0V1000M1550 0V1000M0 50H1600M0 100H1600M0 150H1600M0 200H1600M0 250H1600M0 300H1600M0 350H1600M0 400H1600M0 450H1600M0 500H1600M0 550H1600M0 600H1600M0 650H1600M0 700H1600M0 750H1600M0 800H1600M0 850H1600M0 900H1600M0 950H1600" stroke="#334155" stroke-opacity=".07" fill="none"/>
+<text x="70" y="82" font-size="44" font-weight="700" fill="#1e293b">Side view</text><text x="70" y="124" font-size="28" fill="#64748b">All dimensions in millimetres. With 100 mm cushion</text>
+<line x1="790" y1="565" x2="190" y2="565" stroke="#c2570c" stroke-width="5"/>
+<line x1="790" y1="733" x2="190" y2="733" stroke="#c2570c" stroke-width="5"/>
+<line x1="190" y1="805" x2="190" y2="445" stroke="#c2570c" stroke-width="5"/>
+<line x1="790" y1="805" x2="790" y2="295" stroke="#c2570c" stroke-width="5"/>
+<line x1="190" y1="445" x2="790" y2="445" stroke="#c2570c" stroke-width="5"/>
+<polygon points="208,553 772,553 772,493 208,493" fill="#dcefe5" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<line x1="190" y1="851" x2="790" y2="851" stroke="#64748b" stroke-width="2"/>
+<line x1="190" y1="813" x2="190" y2="859" stroke="#64748b" stroke-width="1.5"/>
+<line x1="183" y1="858" x2="197" y2="844" stroke="#64748b" stroke-width="3"/>
+<line x1="790" y1="813" x2="790" y2="859" stroke="#64748b" stroke-width="1.5"/>
+<line x1="783" y1="858" x2="797" y2="844" stroke="#64748b" stroke-width="3"/>
+<text x="490" y="885" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">1,000</text>
+<line x1="144" y1="805" x2="144" y2="295" stroke="#64748b" stroke-width="2"/>
+<line x1="182" y1="805" x2="136" y2="805" stroke="#64748b" stroke-width="1.5"/>
+<line x1="137" y1="812" x2="151" y2="798" stroke="#64748b" stroke-width="3"/>
+<line x1="182" y1="295" x2="136" y2="295" stroke="#64748b" stroke-width="1.5"/>
+<line x1="137" y1="302" x2="151" y2="288" stroke="#64748b" stroke-width="3"/>
+<text x="132" y="550" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 132 550)">850</text>
+<line x1="836" y1="805" x2="836" y2="445" stroke="#64748b" stroke-width="2"/>
+<line x1="798" y1="805" x2="844" y2="805" stroke="#64748b" stroke-width="1.5"/>
+<line x1="829" y1="812" x2="843" y2="798" stroke="#64748b" stroke-width="3"/>
+<line x1="798" y1="445" x2="844" y2="445" stroke="#64748b" stroke-width="1.5"/>
+<line x1="829" y1="452" x2="843" y2="438" stroke="#64748b" stroke-width="3"/>
+<text x="868" y="625" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 868 625)">600</text>
+<polygon points="1120,535 1480,535 1480,523 1120,523" fill="#e9d5ae" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<line x1="1120" y1="805" x2="1120" y2="535" stroke="#2563eb" stroke-width="4"/>
+<line x1="1480" y1="805" x2="1480" y2="535" stroke="#2563eb" stroke-width="4"/>
+<line x1="1120" y1="775" x2="1480" y2="775" stroke="#2563eb" stroke-width="4"/>
+<line x1="1120" y1="851" x2="1480" y2="851" stroke="#64748b" stroke-width="2"/>
+<line x1="1120" y1="813" x2="1120" y2="859" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1113" y1="858" x2="1127" y2="844" stroke="#64748b" stroke-width="3"/>
+<line x1="1480" y1="813" x2="1480" y2="859" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1473" y1="858" x2="1487" y2="844" stroke="#64748b" stroke-width="3"/>
+<text x="1300" y="885" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">600</text>
+<text x="1300" y="663.7" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Cube table</text>
+</svg>

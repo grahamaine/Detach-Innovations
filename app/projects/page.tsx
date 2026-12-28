@@ -17,7 +17,7 @@ export default async function ProjectsPage() {
       <header className="mb-10 text-center animate-fade-in-up">
         <h1 className="text-4xl font-bold uppercase text-slate-900">Our Projects</h1>
         <p className="mx-auto mt-3 max-w-2xl text-slate-600">
-          Every job starts as a drawing. Watch each one come off the drawing board, then see the finished work. Jobs on private property are shown as drawings and close-ups. Tap any picture to replay it.
+          Real photos of finished work. To see the drawings, materials, costs and stages behind it, open “How it’s built” under a photo.
         </p>
       </header>
       <ProjectsGallery projects={projects} />
