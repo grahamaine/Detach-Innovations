@@ -155,7 +155,7 @@ export const PRODUCTS: Product[] = [
     body: [
       'We cover balconies and terraces with a steel frame: posts on base plates, rafters fixed back to the wall, and purlins carrying translucent sheets that keep the rain off and let daylight through.',
       'The railing is made to match, with horizontal bars welded between the posts and ground smooth.',
-      'This work is on private property, so we show it as structural concept drawings instead of site photos.',
+      'This work is on private property, so we show concept drawings and close-ups of the steelwork, not the home itself.',
     ],
     features: [
       'Steel posts, rafters and purlins',
@@ -166,6 +166,8 @@ export const PRODUCTS: Product[] = [
     uses: ['Balconies', 'Terraces', 'Verandas', 'Rental apartments'],
     photos: [
       { src: '/images/concepts/canopy-frame.svg', alt: 'Structural concept: balcony canopy and railing frame' },
+      { src: '/images/balcony-canopy-fitting.webp', alt: 'Fitting the railing under a translucent canopy' },
+      { src: '/images/balcony-railing-welding.webp', alt: 'Working on the steel railing on site' },
       { src: '/images/concepts/canopy-elevation.svg', alt: 'Structural concept: canopy front elevation' },
       { src: '/images/concepts/canopy-section.svg', alt: 'Structural concept: section from post to wall' },
       { src: '/images/concepts/railing-panel.svg', alt: 'Structural concept: welded railing panel' },
