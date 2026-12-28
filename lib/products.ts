@@ -154,7 +154,7 @@ export const PRODUCTS: Product[] = [
       'Made-to-order steel pieces — step ladders, table and bench frames, railings and grilles — cut, welded and painted in our yard.',
     body: [
       'Beyond full units, we make single steel pieces to your measurements: step ladders, table and bench frames, balcony railings, grilles and brackets.',
-      'Everything is cut and welded in our Entebbe workshop from the same steel stock we sell, then painted in the colour you choose.',
+      'Everything is cut and welded in our Entebbe workshop, then painted in the colour you choose.',
     ],
     features: [
       'Box tube, angle and flat bar construction',
@@ -170,15 +170,6 @@ export const PRODUCTS: Product[] = [
       { src: '/images/studio-railings.webp', alt: 'Steel balcony railings on a studio cabin' },
     ],
   },
-];
-
-export const STEEL_ITEMS = [
-  { title: 'Box & square tube', note: 'For frames, gates and furniture' },
-  { title: 'Angle line', note: 'For frames, brackets and supports' },
-  { title: 'Flat bar', note: 'For bracing, grilles and trims' },
-  { title: 'Round pipe', note: 'For railings, posts and structures' },
-  { title: 'Sheets & roofing', note: 'For cladding, roofs and panels' },
-  { title: 'Cut to length', note: 'Ask and we cut it in the yard' },
 ];
 
 export const STEPS = [

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   appleWebApp: { capable: true, title: 'Detach', statusBarStyle: 'default' },
   metadataBase: new URL(BRAND.siteUrl),
   title: {
-    default: `${BRAND.fullName} — ${BRAND.tagline} | Mobile Cabins, Containers & Steel in Entebbe`,
+    default: `${BRAND.fullName} — ${BRAND.tagline} | Mobile Units, Cabins & Container Conversions in Entebbe`,
     template: `%s | ${BRAND.name}`,
   },
   description: BRAND.description,
@@ -54,7 +54,6 @@ const jsonLd = {
   openingHours: 'Mo-Sa 08:00-18:00',
   makesOffer: [
     ...PRODUCTS.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Product', name: p.title } })),
-    { '@type': 'Offer', itemOffered: { '@type': 'Product', name: 'Steel materials (tube, angle, flat bar, pipe, sheet)' } },
   ],
 };
 

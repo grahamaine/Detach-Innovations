@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import ProductIcon from '@/components/ProductIcon';
-import { Wrench } from 'lucide-react';
 import BuildImg from '@/components/BuildImg';
 import type { Metadata } from 'next';
 import { getProducts } from '@/lib/data';
@@ -46,16 +45,6 @@ export default async function ProductsPage() {
           </Reveal>
         ))}
       </div>
-      <Reveal className="mt-12 rounded-2xl border border-slate-200 bg-slate-50 p-8 md:p-10 flex flex-col md:flex-row items-center gap-6">
-        <div className="grid h-20 w-20 shrink-0 place-items-center rounded-2xl bg-steel text-white animate-float"><Wrench size={40} aria-hidden="true" /></div>
-        <div className="flex-1 text-center md:text-left">
-          <h2 className="text-2xl md:text-3xl font-bold text-slate-900 uppercase">Need steel materials?</h2>
-          <p className="mt-2 text-slate-600">We sell tube, angle, flat bar, pipe and sheets from our bulk stock.</p>
-        </div>
-        <Link href="/steel" className="btn-shine shrink-0 bg-steel hover:bg-steel-dark text-white font-bold px-8 py-3 rounded-xl shadow-lg transition hover:-translate-y-0.5 uppercase tracking-wide">
-          Steel Supply →
-        </Link>
-      </Reveal>
     </div>
   );
 }

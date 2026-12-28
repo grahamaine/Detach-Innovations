@@ -3,7 +3,7 @@ import QuoteForm from '@/components/QuoteForm';
 
 export const metadata: Metadata = {
   title: 'Request a Quote',
-  description: 'Request a quote for a cabin, container conversion, steel furniture, shade lounge or steel materials.',
+  description: 'Request a quote for a cabin, container conversion, shade lounge, steel furniture or custom steel work.',
 };
 
 export default async function RequestPage({ searchParams }: { searchParams: Promise<{ item?: string }> }) {

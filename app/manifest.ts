@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: BRAND.fullName,
     short_name: 'Detach',
-    description: `${BRAND.fullName} — ${BRAND.tagline}. Cabins, containers and steel, fabricated in Entebbe.`,
+    description: `${BRAND.fullName} — ${BRAND.tagline}. Mobile units, cabins and container conversions, fabricated in Entebbe.`,
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',

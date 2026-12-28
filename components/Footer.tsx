@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { AGENCY, BRAND, telLink, waLink } from '@/lib/brand';
 import { PRODUCTS } from '@/lib/products';
 import Logo from '@/components/Logo';
-import { MapPin, Phone, Mail, Clock, Wrench, ClipboardList, Lock, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, ClipboardList, Lock, ArrowRight } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -44,9 +44,6 @@ export default function Footer() {
             </ul>
           </details>
 
-          <Link href="/steel" className="block rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-white font-semibold text-sm uppercase tracking-wide hover:bg-white/10 transition">
-            <span className="flex items-center gap-2"><Wrench size={16} aria-hidden="true" /> Steel Supply <ArrowRight size={14} className="ml-auto" aria-hidden="true" /></span>
-          </Link>
           <Link href="/request" className="block rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-white font-semibold text-sm uppercase tracking-wide hover:bg-white/10 transition">
             <span className="flex items-center gap-2"><ClipboardList size={16} aria-hidden="true" /> Request a Quote <ArrowRight size={14} className="ml-auto" aria-hidden="true" /></span>
           </Link>

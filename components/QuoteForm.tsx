@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { BRAND, waLink } from '@/lib/brand';
 import { PRODUCTS } from '@/lib/products';
 
-const OPTIONS = [...PRODUCTS.map((p) => p.title), 'Steel materials', 'Something else'];
+const OPTIONS = [...PRODUCTS.map((p) => p.title), 'Something else'];
 
 // Saves the request (so it shows in the admin portal and is emailed to the team)
 // and opens WhatsApp with the request filled in.
@@ -75,7 +75,7 @@ export default function QuoteForm({ initial }: { initial?: string }) {
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block text-sm font-medium text-slate-700">
           Size or quantity
-          <input name="size" placeholder="e.g. 3 × 6 m, or 20 lengths of box tube" className={`mt-1 ${field}`} />
+          <input name="size" placeholder="e.g. 3 × 6 m, or 2 units" className={`mt-1 ${field}`} />
         </label>
         <label className="block text-sm font-medium text-slate-700">
           Delivery location
