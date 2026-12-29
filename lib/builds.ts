@@ -365,7 +365,7 @@ export function costOf(slug: string) {
     groups, labour, delivery, materials, overhead, total,
     /** Rounded for headlines. */
     guide: Math.round(total / step) * step,
-    steelKg: Math.round(metres.reduce((t, [k, m]) => t + m * STEEL_KG[k], 0)),
+    steelKg: Math.round(metres.reduce((t, [k, m]) => t + m * STEEL_KG[k as keyof typeof STEEL_KG], 0)),
   };
 }
 
