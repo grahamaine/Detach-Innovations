@@ -2,7 +2,6 @@
 
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { GALLERY_PHOTOS } from '@/lib/gallery-manifest';
-import { isDrawing } from '@/lib/concept-traces';
 import TraceOverlay, { traceFor } from '@/components/TraceOverlay';
 import { X, ChevronLeft, ChevronRight, Expand } from 'lucide-react';
 
@@ -93,9 +92,7 @@ export default function GallerySlideshow() {
           <Expand size={14} aria-hidden="true" /> View full gallery
         </button>
 
-        <p key={`cap-${index}`} className={`absolute bottom-4 left-5 text-sm md:text-base font-semibold text-white drop-shadow animate-fade-in-up ${
-          isDrawing(photos[index].src) ? 'max-w-[calc(100%-7.5rem)] rounded-lg bg-slate-900/80 px-3 py-1' : 'right-24'
-        }`}>
+        <p key={`cap-${index}`} className="absolute bottom-4 left-5 right-24 text-sm md:text-base font-semibold text-white drop-shadow animate-fade-in-up">
           {photos[index].caption}
         </p>
 
@@ -142,7 +139,7 @@ export default function GallerySlideshow() {
                 className="group relative aspect-square overflow-hidden rounded-xl ring-1 ring-white/10"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={src} alt={caption} loading="lazy" className={`h-full w-full group-hover:scale-110 transition duration-500 ${isDrawing(src) ? 'bg-white object-contain' : 'object-cover'}`} />
+                <img src={src} alt={caption} loading="lazy" className="h-full w-full object-cover group-hover:scale-110 transition duration-500" />
                 <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-2 pt-6 text-left text-xs font-medium text-white">{caption}</span>
               </button>
             ))}

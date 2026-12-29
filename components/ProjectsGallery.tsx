@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import BuildImg from '@/components/BuildImg';
 import { PROJECT_CATEGORIES, type Project } from '@/lib/projects';
 
@@ -37,8 +38,13 @@ export default function ProjectsGallery({ projects }: { projects: Project[] }) {
               className="block h-auto w-full"
               frameClass="w-full"
             />
-            <figcaption className="flex items-center justify-between gap-3 px-4 py-3">
-              <span className="font-semibold text-slate-900">{p.title}</span>
+            <figcaption className="flex items-start justify-between gap-3 px-4 py-3">
+              <span>
+                <span className="block font-semibold text-slate-900">{p.title}</span>
+                {p.product && (
+                  <Link href={`/products/${p.product}`} className="mt-1 inline-block py-1 text-sm font-medium text-brand hover:underline">How it’s built →</Link>
+                )}
+              </span>
               <span className="shrink-0 rounded-full bg-slate-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-slate-600">{p.category}</span>
             </figcaption>
           </figure>

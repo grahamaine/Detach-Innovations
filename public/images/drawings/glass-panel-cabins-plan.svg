@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="'Arial Narrow','Roboto Condensed',Arial,sans-serif">
+<rect width="1600" height="1000" fill="#fff"/><path d="M50 0V1000M100 0V1000M150 0V1000M200 0V1000M250 0V1000M300 0V1000M350 0V1000M400 0V1000M450 0V1000M500 0V1000M550 0V1000M600 0V1000M650 0V1000M700 0V1000M750 0V1000M800 0V1000M850 0V1000M900 0V1000M950 0V1000M1000 0V1000M1050 0V1000M1100 0V1000M1150 0V1000M1200 0V1000M1250 0V1000M1300 0V1000M1350 0V1000M1400 0V1000M1450 0V1000M1500 0V1000M1550 0V1000M0 50H1600M0 100H1600M0 150H1600M0 200H1600M0 250H1600M0 300H1600M0 350H1600M0 400H1600M0 450H1600M0 500H1600M0 550H1600M0 600H1600M0 650H1600M0 700H1600M0 750H1600M0 800H1600M0 850H1600M0 900H1600M0 950H1600" stroke="#334155" stroke-opacity=".07" fill="none"/>
+<text x="70" y="82" font-size="44" font-weight="700" fill="#1e293b">Floor plan</text><text x="70" y="124" font-size="28" fill="#64748b">All dimensions in millimetres. Example site-office layout</text>
+<polygon points="399.3,695.7 1270.7,695.7 1270.7,260 399.3,260" fill="#e2e8f0" fill-opacity="1" stroke="#1e293b" stroke-width="3"/>
+<polygon points="406.5,688.5 1263.5,688.5 1263.5,267.3 406.5,267.3" fill="#fff" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<line x1="413.8" y1="692.8" x2="1081.9" y2="692.8" stroke="#0891b2" stroke-width="9"/>
+<polygon points="1009.3,870 1270.7,870 1270.7,695.7 1009.3,695.7" fill="#eef2f5" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<text x="1140" y="791.5" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Raised deck</text>
+<line x1="1108" y1="692.8" x2="1238.8" y2="692.8" stroke="#fff" stroke-width="10"/>
+<line x1="1108" y1="695.7" x2="1108" y2="565" stroke="#1e293b" stroke-width="3"/>
+<text x="1176.3" y="652.9" font-size="24" text-anchor="middle" fill="#64748b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Door</text>
+<polygon points="442.9,630.4 675.2,630.4 675.2,528.7 442.9,528.7" fill="#e9d5ae" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<text x="559" y="588.2" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Desk</text>
+<polygon points="762.4,630.4 994.8,630.4 994.8,528.7 762.4,528.7" fill="#e9d5ae" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<text x="878.6" y="588.2" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Desk</text>
+<polygon points="406.5,339.9 747.9,339.9 747.9,267.3 406.5,267.3" fill="#e9d5ae" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<text x="576.5" y="312.2" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Shelving</text>
+<polygon points="893.1,441.5 1125.5,441.5 1125.5,318.1 893.1,318.1" fill="#e9d5ae" fill-opacity="1" stroke="#1e293b" stroke-width="2"/>
+<text x="1009.3" y="387.8" font-size="26" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Meeting table</text>
+<text x="718.8" y="671.1" font-size="22" text-anchor="middle" fill="#0e7490" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">Glazing</text>
+<line x1="399.3" y1="214" x2="1270.7" y2="214" stroke="#64748b" stroke-width="2"/>
+<line x1="399.3" y1="252" x2="399.3" y2="206" stroke="#64748b" stroke-width="1.5"/>
+<line x1="392.3" y1="221" x2="406.3" y2="207" stroke="#64748b" stroke-width="3"/>
+<line x1="1270.7" y1="252" x2="1270.7" y2="206" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1263.7" y1="221" x2="1277.7" y2="207" stroke="#64748b" stroke-width="3"/>
+<text x="835" y="202" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">6,000</text>
+<line x1="353.3" y1="695.7" x2="353.3" y2="260" stroke="#64748b" stroke-width="2"/>
+<line x1="391.3" y1="695.7" x2="345.3" y2="695.7" stroke="#64748b" stroke-width="1.5"/>
+<line x1="346.3" y1="702.7" x2="360.3" y2="688.7" stroke="#64748b" stroke-width="3"/>
+<line x1="391.3" y1="260" x2="345.3" y2="260" stroke="#64748b" stroke-width="1.5"/>
+<line x1="346.3" y1="267" x2="360.3" y2="253" stroke="#64748b" stroke-width="3"/>
+<text x="341.3" y="477.9" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 341.3 477.9)">3,000</text>
+<line x1="1009.3" y1="916" x2="1270.7" y2="916" stroke="#64748b" stroke-width="2"/>
+<line x1="1009.3" y1="878" x2="1009.3" y2="924" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1002.3" y1="923" x2="1016.3" y2="909" stroke="#64748b" stroke-width="3"/>
+<line x1="1270.7" y1="878" x2="1270.7" y2="924" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1263.7" y1="923" x2="1277.7" y2="909" stroke="#64748b" stroke-width="3"/>
+<text x="1140" y="950" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">1,800</text>
+<line x1="1316.7" y1="870" x2="1316.7" y2="695.7" stroke="#64748b" stroke-width="2"/>
+<line x1="1278.7" y1="870" x2="1324.7" y2="870" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1309.7" y1="877" x2="1323.7" y2="863" stroke="#64748b" stroke-width="3"/>
+<line x1="1278.7" y1="695.7" x2="1324.7" y2="695.7" stroke="#64748b" stroke-width="1.5"/>
+<line x1="1309.7" y1="702.7" x2="1323.7" y2="688.7" stroke="#64748b" stroke-width="3"/>
+<text x="1348.7" y="782.9" font-size="28" text-anchor="middle" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round" transform="rotate(-90 1348.7 782.9)">1,200</text>
+</svg>

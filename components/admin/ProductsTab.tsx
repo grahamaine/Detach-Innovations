@@ -58,7 +58,7 @@ function ProductCard({ p, edit }: { p: Product; edit?: Edit }) {
   return (
     <div className={`${card} flex flex-col gap-4 sm:flex-row`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={p.photos[0].src} alt="" className="h-28 w-full rounded-lg object-cover sm:w-36" />
+      <img src={p.photo.src} alt="" className="h-28 w-full rounded-lg object-cover sm:w-36" />
       <div className="flex-1 space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h3 className="flex items-center gap-2 font-bold uppercase text-slate-900"><ProductIcon slug={p.slug} size={18} className="text-brand" />{p.title}{hidden && <EyeOff size={16} className="text-slate-400" aria-label="Hidden" />}</h3>
@@ -69,7 +69,7 @@ function ProductCard({ p, edit }: { p: Product; edit?: Edit }) {
         </div>
         <label className="block text-sm font-medium text-slate-700">
           Price shown on the site
-          <input value={price} onChange={(e) => setPrice(e.target.value)} maxLength={80} placeholder="From UGX 8,500,000" className={`mt-1 ${field}`} />
+          <input value={price} onChange={(e) => setPrice(e.target.value)} maxLength={80} placeholder="Leave empty to show the guide cost" className={`mt-1 ${field}`} />
         </label>
         <label className="block text-sm font-medium text-slate-700">
           Short description

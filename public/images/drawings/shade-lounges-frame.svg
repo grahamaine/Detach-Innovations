@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="'Arial Narrow','Roboto Condensed',Arial,sans-serif">
+<rect width="1600" height="1000" fill="#fff"/><path d="M50 0V1000M100 0V1000M150 0V1000M200 0V1000M250 0V1000M300 0V1000M350 0V1000M400 0V1000M450 0V1000M500 0V1000M550 0V1000M600 0V1000M650 0V1000M700 0V1000M750 0V1000M800 0V1000M850 0V1000M900 0V1000M950 0V1000M1000 0V1000M1050 0V1000M1100 0V1000M1150 0V1000M1200 0V1000M1250 0V1000M1300 0V1000M1350 0V1000M1400 0V1000M1450 0V1000M1500 0V1000M1550 0V1000M0 50H1600M0 100H1600M0 150H1600M0 200H1600M0 250H1600M0 300H1600M0 350H1600M0 400H1600M0 450H1600M0 500H1600M0 550H1600M0 600H1600M0 650H1600M0 700H1600M0 750H1600M0 800H1600M0 850H1600M0 900H1600M0 950H1600" stroke="#334155" stroke-opacity=".07" fill="none"/>
+<text x="70" y="82" font-size="44" font-weight="700" fill="#1e293b">Steel frame</text><text x="70" y="124" font-size="28" fill="#64748b">Colours show the steel section used</text>
+<line x1="589.9" y1="160" x2="1398.3" y2="339.6" stroke="#c2570c" stroke-width="5"/>
+<line x1="601.3" y1="520.7" x2="601.3" y2="194.1" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="968.8" y1="602.4" x2="968.8" y2="275.7" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="1336.2" y1="684" x2="1336.2" y2="357.4" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="564.6" y1="185.9" x2="1373" y2="365.6" stroke="#1e293b" stroke-width="9"/>
+<line x1="601.3" y1="500.3" x2="1336.2" y2="663.6" stroke="#c2570c" stroke-width="5"/>
+<line x1="601.3" y1="221.3" x2="1336.2" y2="384.6" stroke="#c2570c" stroke-width="5"/>
+<line x1="512.2" y1="189.4" x2="1320.6" y2="369.1" stroke="#c2570c" stroke-width="5"/>
+<line x1="434.6" y1="218.8" x2="1243" y2="398.5" stroke="#c2570c" stroke-width="5"/>
+<line x1="238.5" y1="322.1" x2="626.6" y2="175" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="422.2" y1="362.9" x2="810.3" y2="215.8" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="605.9" y1="403.7" x2="994.1" y2="256.6" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="789.7" y1="444.6" x2="1177.8" y2="297.5" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="973.4" y1="485.4" x2="1361.5" y2="338.3" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="263.8" y1="696.3" x2="601.3" y2="500.3" stroke="#c2570c" stroke-width="5"/>
+<line x1="998.7" y1="859.6" x2="1336.2" y2="663.6" stroke="#c2570c" stroke-width="5"/>
+<line x1="263.8" y1="417.3" x2="601.3" y2="221.3" stroke="#c2570c" stroke-width="5"/>
+<line x1="998.7" y1="580.6" x2="1336.2" y2="384.6" stroke="#c2570c" stroke-width="5"/>
+<line x1="357" y1="248.3" x2="1165.4" y2="427.9" stroke="#c2570c" stroke-width="5"/>
+<line x1="279.4" y1="277.7" x2="1087.8" y2="457.3" stroke="#c2570c" stroke-width="5"/>
+<line x1="263.8" y1="716.7" x2="263.8" y2="322" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="631.2" y1="798.3" x2="631.2" y2="403.7" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="998.7" y1="880" x2="998.7" y2="485.3" stroke="#0f7a52" stroke-width="6.5"/>
+<line x1="227" y1="313.9" x2="1035.4" y2="493.5" stroke="#1e293b" stroke-width="9"/>
+<line x1="201.7" y1="307.1" x2="1010.1" y2="486.8" stroke="#c2570c" stroke-width="5"/>
+<line x1="80" y1="952" x2="140" y2="952" stroke="#1e293b" stroke-width="11"/>
+<text x="154" y="961" font-size="28" text-anchor="start" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">100 × 50 × 3 mm</text>
+<line x1="440" y1="952" x2="500" y2="952" stroke="#0f7a52" stroke-width="8.5"/>
+<text x="514" y="961" font-size="28" text-anchor="start" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">50 × 50 × 3 mm</text>
+<line x1="800" y1="952" x2="860" y2="952" stroke="#c2570c" stroke-width="7"/>
+<text x="874" y="961" font-size="28" text-anchor="start" fill="#1e293b" font-weight="500" stroke="#fff" stroke-width="7" paint-order="stroke" stroke-linejoin="round">40 × 40 × 2 mm</text>
+</svg>
