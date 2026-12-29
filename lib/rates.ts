@@ -1,18 +1,38 @@
 // Prices used for the guide costs on the product pages, in Uganda shillings.
 // Change a number here and every cost on the site follows.
 //
-// basis: 'listed'   = taken from a price published by a Ugandan seller or price guide, Dec 2026
+// The workshop buys from Doshi Hardware (U) and Roofings Uganda. Neither publishes a full price list,
+// so replace these with their quotation when it comes.
+//
+// basis: 'doshi'    = Doshi's online price per kilo x the weight of the section (see DOSHI_PER_KG)
+//        'roofings' = price a Kampala dealer advertises for the Roofings-made product, Dec 2026
+//        'listed'   = taken from a price published by another Ugandan seller or price guide, Dec 2026
 //        'estimate' = our estimate, to be replaced with the workshop's own buying price
-export type Rate = { name: string; unit: string; ugx: number; basis: 'listed' | 'estimate' };
+export type Rate = { name: string; unit: string; ugx: number; basis: 'doshi' | 'roofings' | 'listed' | 'estimate' };
 const listed = (name: string, unit: string, ugx: number): Rate => ({ name, unit, ugx, basis: 'listed' });
 const estimate = (name: string, unit: string, ugx: number): Rate => ({ name, unit, ugx, basis: 'estimate' });
 
+const doshi = (name: string, unit: string, ugx: number): Rate => ({ name, unit, ugx, basis: 'doshi' });
+const roofings = (name: string, unit: string, ugx: number): Rate => ({ name, unit, ugx, basis: 'roofings' });
+
+/** Steel weight in kg per metre. */
+export const STEEL_KG = { rhs100: 6.71, shs50: 4.35, shs40: 2.31, shs25: 1.06 };
+/**
+ * Average of three undated prices on Doshi Hardware (U)'s SASBUZ shop pages, 6 m lengths:
+ * 40x40x4 mm at 181,500 (26.3 kg), 100x100x6 at 669,000 (102 kg), 150x150x6 at 1,113,000 (158.4 kg).
+ * Check: an undated Roofings quotation for mixed steel came to 2,026,300 with VAT for 495 kg, about 4,100 per kg,
+ * so Roofings may be cheaper. It did not show which products, so it is not used here.
+ */
+const DOSHI_PER_KG = 6_830;
+/** Price of a 6 m length at Doshi's rate, to the nearest 1,000. */
+const length6m = (kgPerMetre: number) => Math.round((kgPerMetre * 6 * DOSHI_PER_KG) / 1000) * 1000;
+
 export const RATES = {
   // Steel, 6 m lengths
-  rhs100: listed('Hollow section 100 × 50 × 3 mm', '6 m length', 150_000),
-  shs50: estimate('Hollow section 50 × 50 × 3 mm', '6 m length', 125_000),
-  shs40: listed('Hollow section 40 × 40 × 2 mm', '6 m length', 95_000),
-  shs25: estimate('Hollow section 25 × 25 × 1.5 mm', '6 m length', 45_000),
+  rhs100: doshi('Hollow section 100 × 50 × 3 mm', '6 m length', length6m(STEEL_KG.rhs100)),
+  shs50: doshi('Hollow section 50 × 50 × 3 mm', '6 m length', length6m(STEEL_KG.shs50)),
+  shs40: doshi('Hollow section 40 × 40 × 2 mm', '6 m length', length6m(STEEL_KG.shs40)),
+  shs25: doshi('Hollow section 25 × 25 × 1.5 mm', '6 m length', length6m(STEEL_KG.shs25)),
   basePlate: estimate('Base plate 150 × 150 × 6 mm with 4 anchor bolts', 'set', 35_000),
   wallAnchor: estimate('M12 wall anchor', 'piece', 6_000),
   welding: estimate('Welding rods, cutting and grinding discs', 'allowance', 1_000),
@@ -29,7 +49,8 @@ export const RATES = {
   panel50: estimate('Insulated sandwich panel 50 mm', 'm²', 85_000),
   timber: listed('Timber 4 × 2 inch, 12 ft', 'piece', 12_000),
   vinyl: estimate('Vinyl floor covering', 'm²', 30_000),
-  roofSheet: estimate('Pre-painted box-profile roofing sheet', 'metre', 20_000),
+  // Super Eco gauge 28: 65,000 for a 10 ft (3.05 m) sheet
+  roofSheet: roofings('Pre-painted box-profile roofing sheet, gauge 28', 'metre', 21_300),
   clearSheet: listed('Translucent roofing sheet, 3 m', 'sheet', 45_000),
   flashing: estimate('Flashings, gutter, roofing screws and sealant', 'allowance', 1_000),
   shadeNet: estimate('Shade net with ties', 'm²', 6_000),
@@ -61,9 +82,6 @@ export const RATES = {
 } as const satisfies Record<string, Rate>;
 
 export type RateKey = keyof typeof RATES;
-
-/** Steel weight in kg per metre, used for the lifting weight. */
-export const STEEL_KG: Record<string, number> = { rhs100: 6.7, shs50: 4.35, shs40: 2.35, shs25: 1.06 };
 
 /** Extra steel bought to cover cutting waste. */
 export const STEEL_WASTE = 0.07;
